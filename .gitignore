@@ -1,0 +1,30 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+.mvn/wrapper/maven-wrapper.jar
+apache-maven-*/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Node
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Temporary files
+maven.zip
+setup_mvnw.ps1
+mvnw
+mvnw.cmd
+.mvn/
